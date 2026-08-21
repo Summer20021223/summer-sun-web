@@ -1,0 +1,8 @@
+# Video files are hosted on Cloudflare R2, not committed to this repo.
+# The live site references them by R2 URL — see each project's videos/
+# folder README for the upload workflow.
+assets/**/*.mp4
+
+# OS junk
+.DS_Store
+Thumbs.db

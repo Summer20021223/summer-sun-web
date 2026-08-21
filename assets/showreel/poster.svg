@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" preserveAspectRatio="xMidYMid slice" role="img" aria-label="SHOWREEL placeholder">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161616"/>
+      <stop offset="100%" stop-color="#030303"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#g)"/>
+  <rect x="0.5" y="0.5" width="1919" height="1079" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+  <g stroke="rgba(255,255,255,0.28)" stroke-width="1.5">
+    <path d="M 43.2 43.2 L 43.2 69.12 M 43.2 43.2 L 43.2 69.12"/>
+    <path d="M 1876.8 43.2 L 1876.8 69.12 M 1876.8 43.2 L 1850.88 69.12"/>
+    <path d="M 43.2 1010.88 L 43.2 1036.8 M 43.2 1036.8 L 43.2 1010.88"/>
+    <path d="M 1876.8 1010.88 L 1876.8 1036.8 M 1876.8 1036.8 L 1850.88 1010.88"/>
+  </g>
+  <text x="50%" y="47" fill="rgba(255,255,255,0.55)" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="49.9" letter-spacing="7.0" text-anchor="middle">SHOWREEL</text>
+  <text x="50%" y="54" fill="rgba(255,255,255,0.28)" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25.0" letter-spacing="3.0" text-anchor="middle">DROP showreel.mp4 IN /assets/showreel — 16:9</text>
+</svg>

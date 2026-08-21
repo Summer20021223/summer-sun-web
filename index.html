@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuqian Sun — Motion &amp; Interactive Design</title>
+  <meta name="description" content="Portfolio of Yuqian Sun — motion graphics, 3D, and interactive media.">
+  <link rel="icon" href="assets/logo/logo-placeholder.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home">
+        <!-- WORDMARK: swap assets/logo/logo-placeholder.svg for your own SVG or PNG; keep this <img> tag as-is. -->
+        <img src="assets/logo/logo-placeholder.svg" alt="Yuqian Sun logo" class="logo-img">
+        <!-- LOGO MARK: assets/logo/logo.png sits to the right of the wordmark, same line, vertically centered. -->
+        <img src="assets/logo/logo.png" alt="Yuqian Sun mark" class="logo-mark">
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#work" class="nav-link">Work</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SHOWREEL: video is hosted on Cloudflare R2 (not in this repo — see assets/showreel/README.md). To change it, re-upload to R2 at the same key or update the src below. Frame is set to a 2.35:1 cinematic ratio in css/style.css (.showreel-frame) — update that if your cut uses a different ratio. -->
+  <section class="showreel" id="showreel">
+    <div class="showreel-frame">
+      <video
+        class="showreel-video"
+        id="showreelVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        disablePictureInPicture
+        preload="auto"
+        poster="assets/showreel/poster.svg">
+        <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/showreel/showreel.mp4" type="video/mp4">
+      </video>
+    </div>
+    <span class="showreel-label">Motion / 3D / Interactive</span>
+  </section>
+
+  <section class="section work" id="work">
+    <div class="section-heading reveal">
+      <h2>Selected Work</h2>
+      <span class="eyebrow">2026 —</span>
+    </div>
+
+    <div class="project-list">
+
+      <!-- PROJECT CARD — duplicate this whole <article> block to add another project. -->
+      <article class="project-card reveal">
+        <a href="cosmic-blue.html" class="project-card-link" aria-label="View Cosmic Blue project">
+          <div class="project-media ratio-185" data-hover-video="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/hover.mp4">
+            <img src="assets/projects/cosmic-blue/cover.jpg" alt="Cosmic Blue — still frame" class="project-cover" loading="lazy">
+            <video class="project-hover-video" muted loop playsinline preload="none"></video>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Cosmic Blue</h3>
+            <div class="project-meta">
+              <span class="project-year">2026</span>
+              <span class="project-divider">·</span>
+              <span class="project-category">Motion Graphics</span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- PROJECT CARD -->
+      <article class="project-card reveal">
+        <a href="bebop-brain.html" class="project-card-link" aria-label="View Bebop Brain project">
+          <div class="project-media ratio-185" data-hover-video="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/bebop-brain/hover.mp4">
+            <img src="assets/projects/bebop-brain/cover.jpg" alt="Bebop Brain — still frame" class="project-cover" loading="lazy">
+            <video class="project-hover-video" muted loop playsinline preload="none"></video>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Bebop Brain</h3>
+            <div class="project-meta">
+              <span class="project-year">2026</span>
+              <span class="project-divider">·</span>
+              <span class="project-category">Interactive Media</span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <!-- CONTACT LINKS: edit these href values. Also see contact.html. -->
+        <a href="mailto:s.yuqian@wustl.edu" class="footer-link">Email</a>
+        <a href="https://www.instagram.com/yuqian.ss/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/in/yuqian-sun-90630b276/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.artstation.com/summer584" class="footer-link" target="_blank" rel="noopener noreferrer">ArtStation</a>
+      </div>
+      <span class="footer-meta">&copy; 2026 Yuqian Sun</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

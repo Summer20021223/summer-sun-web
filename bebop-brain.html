@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bebop Brain — Yuqian Sun</title>
+  <meta name="description" content="Bebop Brain — interactive media project by Yuqian Sun.">
+  <link rel="icon" href="assets/logo/logo-placeholder.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home">
+        <img src="assets/logo/logo-placeholder.svg" alt="Yuqian Sun logo" class="logo-img">
+        <img src="assets/logo/logo.png" alt="Yuqian Sun mark" class="logo-mark">
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#work" class="nav-link">Work</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       1. FULL FILM — real, user-controlled HTML5 player, same treatment
+       as the Cosmic Blue page (.film-player / .film-player-frame). Not
+       muted, not autoplaying, not looping — visitors press play
+       themselves. Video is hosted on Cloudflare R2 (not in this repo);
+       poster image stays local. Update the src below if re-uploaded.
+       ============================================================ -->
+  <section class="film-player">
+    <div class="film-player-frame">
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        poster="assets/projects/bebop-brain/videos/full-film-poster.jpg?v=1787295056">
+        <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/bebop-brain/full-film.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. TEXT BLOCK — title, meta, short description
+       ============================================================ -->
+  <section class="media text-block reveal">
+    <span class="eyebrow">Project</span>
+    <h1 class="project-title-lg">Bebop Brain</h1>
+    <div class="project-meta-row">
+      <span>2026</span>
+      <span>Interactive Media</span>
+      <span>Audio Visual</span>
+    </div>
+    <p>
+      Bebop Brain is an interactive audiovisual experiment built in Unreal Engine, where
+      live musical input drives the movement, behavior, and visual transformation of a
+      digital brain. Inspired by jazz improvisation, the project explores how spontaneous
+      musical gestures can become responsive motion, particles, and real-time visual
+      systems.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       3. INSPIRATION — two reference images at their own natural
+       aspect ratio, height-matched with "music" ~12.5% larger than
+       "book" (.scale-lg).
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-label-row">
+      <span class="eyebrow">Inspiration</span>
+    </div>
+    <div class="media-duo">
+      <img src="assets/projects/bebop-brain/images/book.png" alt="Bebop Brain — inspiration reference, book" loading="lazy">
+      <img src="assets/projects/bebop-brain/images/music.png" alt="Bebop Brain — inspiration reference, music" loading="lazy" class="scale-lg">
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. MUSIC NOTES — single image at its own natural aspect ratio
+       (2195x779, ~2.82:1) — no forced crop/letterbox. Scaled to 70%
+       width via .media-scale-70 (was full content width).
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-scale-70">
+      <div class="media-label-row">
+        <span class="eyebrow">Music Notes</span>
+      </div>
+      <div class="media-natural">
+        <img src="assets/projects/bebop-brain/images/music-notes.png" alt="Bebop Brain — music notes" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. INTERACTIVE DEVICE — single image at its own natural aspect
+       ratio (1277x568, ~2.25:1) — no forced crop/letterbox. Scaled to
+       70% width via .media-scale-70, matching Music Notes above.
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-scale-70">
+      <div class="media-label-row">
+        <span class="eyebrow">Interactive Device</span>
+      </div>
+      <div class="media-natural">
+        <img src="assets/projects/bebop-brain/images/keyboard.png" alt="Bebop Brain — interactive device, keyboard" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. LIVE / JAMMING — four images, 2-column grid (2 per row).
+       Sources are close but not identical ratios (~1.78-1.85). Uses
+       .natural-fit so each image renders at its own natural size (no
+       forced box, no object-fit, no background) instead of sharing one
+       aspect ratio.
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-label-row">
+      <span class="eyebrow">Live / Jamming</span>
+    </div>
+    <div class="media-grid natural-fit">
+      <figure class="media-frame">
+        <img src="assets/projects/bebop-brain/images/live-01.png" alt="Bebop Brain — live / jamming 01" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/bebop-brain/images/live-02.png" alt="Bebop Brain — live / jamming 02" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/bebop-brain/images/live-03.png" alt="Bebop Brain — live / jamming 03" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/bebop-brain/images/live-04.png" alt="Bebop Brain — live / jamming 04" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. CREDITS
+       ============================================================ -->
+  <section class="media credits-block reveal">
+    <span class="eyebrow" style="margin-bottom: 20px; display: block;">Credits</span>
+    <dl class="credits-grid">
+      <div>
+        <dt>Role</dt>
+        <dd>Direction, Technical Art, Design</dd>
+      </div>
+      <div>
+        <dt>Software</dt>
+        <dd>Unreal Engine</dd>
+      </div>
+      <div>
+        <dt>Year</dt>
+        <dd>2026</dd>
+      </div>
+      <div>
+        <dt>Type</dt>
+        <dd>Personal Project</dd>
+      </div>
+    </dl>
+  </section>
+
+  <div class="project-footer-nav">
+    <a href="cosmic-blue.html">← Previous Project: Cosmic Blue</a>
+    <a href="index.html#work">Back to Work →</a>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="mailto:s.yuqian@wustl.edu" class="footer-link">Email</a>
+        <a href="https://www.instagram.com/yuqian.ss/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/in/yuqian-sun-90630b276/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.artstation.com/summer584" class="footer-link" target="_blank" rel="noopener noreferrer">ArtStation</a>
+      </div>
+      <span class="footer-meta">&copy; 2026 Yuqian Sun</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

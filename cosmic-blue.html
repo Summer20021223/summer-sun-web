@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Blue — Yuqian Sun</title>
+  <meta name="description" content="Cosmic Blue — motion graphics project by Yuqian Sun.">
+  <link rel="icon" href="assets/logo/logo-placeholder.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Home">
+        <img src="assets/logo/logo-placeholder.svg" alt="Yuqian Sun logo" class="logo-img">
+        <img src="assets/logo/logo.png" alt="Yuqian Sun mark" class="logo-mark">
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#work" class="nav-link">Work</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       1. FULL FILM — real, user-controlled HTML5 player (not an
+       ambient background loop). Not muted, not autoplaying, not
+       looping — visitors press play themselves. Video is hosted on
+       Cloudflare R2 (not in this repo); poster image stays local.
+       ============================================================ -->
+  <section class="film-player">
+    <div class="film-player-frame">
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        poster="assets/projects/cosmic-blue/videos/full-film-poster.jpg?v=1787287952">
+        <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/full-film.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. TEXT BLOCK — title, meta, short description
+       ============================================================ -->
+  <section class="media text-block reveal">
+    <span class="eyebrow">Project</span>
+    <h1 class="project-title-lg">Cosmic Blue</h1>
+    <div class="project-meta-row">
+      <span>2026</span>
+      <span>Motion Graphics</span>
+      <span>Personal Project</span>
+    </div>
+    <p>
+      A music video for Kenny Dorham's "Along Together," created in Unreal Engine.
+      Set inside a space jazz bar, the piece blends retro-futurist worldbuilding,
+      cinematic lighting, and music-driven motion to create a moody visual atmosphere.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       3. INSPIRATION — four smaller reference images in one row
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-label-row">
+      <span class="eyebrow">Inspiration</span>
+    </div>
+    <div class="media-quad">
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/inspiration-01.png" alt="Cosmic Blue — inspiration reference 01" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/inspiration-02.png" alt="Cosmic Blue — inspiration reference 02" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <!-- This source photo is landscape while its card is portrait, so a plain
+             center crop cuts too much of the stage/audience on one side. Tuned
+             object-position keeps the full band and most of the crowd in frame. -->
+        <img src="assets/projects/cosmic-blue/images/inspiration-03.png" alt="Cosmic Blue — inspiration reference 03" loading="lazy" style="object-position: 40% center;">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/inspiration-04.png" alt="Cosmic Blue — inspiration reference 04" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. CONCEPT IMAGES — four large ~2:1 images, 2-column grid
+       (2 per row).
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-label-row">
+      <span class="eyebrow">Concept Images</span>
+    </div>
+    <div class="media-grid">
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/concept-01.png" alt="Cosmic Blue — concept image 01" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/concept-02.png" alt="Cosmic Blue — concept image 02" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/concept-03.png" alt="Cosmic Blue — concept image 03" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/concept-04.png" alt="Cosmic Blue — concept image 04" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. CHARACTER DESIGN — three stills + one looping clip, 2x2 grid.
+       Files expected at:
+       assets/projects/cosmic-blue/images/character-01.png
+       assets/projects/cosmic-blue/images/character-02.png
+       assets/projects/cosmic-blue/images/character-03.png
+       character-04.mp4 is hosted on Cloudflare R2 (not in this repo).
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="character-design-scale">
+      <div class="media-label-row">
+        <span class="eyebrow">Character Design</span>
+      </div>
+      <div class="character-grid">
+        <figure class="media-frame">
+          <img src="assets/projects/cosmic-blue/images/character-01.png" alt="Cosmic Blue — character design 01" loading="lazy">
+        </figure>
+        <figure class="media-frame crop-ui">
+          <img src="assets/projects/cosmic-blue/images/character-02.png" alt="Cosmic Blue — character design 02" loading="lazy">
+        </figure>
+        <figure class="media-frame crop-ui">
+          <img src="assets/projects/cosmic-blue/images/character-03.png" alt="Cosmic Blue — character design 03" loading="lazy">
+        </figure>
+        <figure class="media-frame crop-ui">
+          <!-- Behaves like a looping GIF, not a video player: no controls,
+               muted/loop/playsinline, and lazy-loaded via the existing
+               .lazy-video IntersectionObserver in js/main.js — src is only
+               assigned (and playback starts) once scrolled into view, and
+               it pauses again once scrolled out. -->
+          <video
+            class="lazy-video"
+            data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/character-04.mp4"
+            muted loop playsinline preload="none">
+          </video>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. SCENE DESIGN — four ~2.35:1 images, 2-column grid (2 per row).
+       Same layout as Concept Images (.media-grid), with a ratio-scene
+       modifier matching these files' actual ~2.11:1 ratio (2912x1382)
+       rather than Concept Images' 2:1.
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-label-row">
+      <span class="eyebrow">Scene Design</span>
+    </div>
+    <div class="media-grid ratio-scene">
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/scene-01.png" alt="Cosmic Blue — scene design 01" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/scene-02.png" alt="Cosmic Blue — scene design 02" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/scene-03.png" alt="Cosmic Blue — scene design 03" loading="lazy">
+      </figure>
+      <figure class="media-frame">
+        <img src="assets/projects/cosmic-blue/images/scene-04.png" alt="Cosmic Blue — scene design 04" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. STYLE REFERENCE — single full-width image at its own natural
+       aspect ratio (2192x787, ~2.79:1) — no forced crop/letterbox.
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-label-row">
+      <span class="eyebrow">Style Reference</span>
+    </div>
+    <div class="media-natural">
+      <img src="assets/projects/cosmic-blue/images/style-reference.png" alt="Cosmic Blue — style reference" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. FINAL SEQUENCE — seven closing video shots, stacked one per
+       row at each clip's own natural aspect ratio (no crop/stretch).
+       Each behaves like a moving shot, not a player: no controls,
+       muted/loop/playsinline, lazy-loaded via the existing .lazy-video
+       IntersectionObserver in js/main.js — src is only assigned (and
+       playback starts) once scrolled into view, and pauses again once
+       scrolled out.
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="media-stack">
+      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot7%20copy.mp4" muted loop playsinline preload="none"></video>
+      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot4%20copy.mp4" muted loop playsinline preload="none"></video>
+      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot13%20copy.mp4" muted loop playsinline preload="none"></video>
+      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot8%20copy.mp4" muted loop playsinline preload="none"></video>
+      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot19%20copy.mp4" muted loop playsinline preload="none"></video>
+      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot12%20copy.mp4" muted loop playsinline preload="none"></video>
+      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot23%20copy.mp4" muted loop playsinline preload="none"></video>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       9. CREDITS
+       ============================================================ -->
+  <section class="media credits-block reveal">
+    <span class="eyebrow" style="margin-bottom: 20px; display: block;">Credits</span>
+    <dl class="credits-grid">
+      <div>
+        <dt>Role</dt>
+        <dd>Direction, Animation, 3D</dd>
+      </div>
+      <div>
+        <dt>Software</dt>
+        <dd>Unreal Engine, Maya</dd>
+      </div>
+      <div>
+        <dt>Year</dt>
+        <dd>2026</dd>
+      </div>
+      <div>
+        <dt>Type</dt>
+        <dd>Personal Project</dd>
+      </div>
+    </dl>
+  </section>
+
+  <div class="project-footer-nav">
+    <a href="index.html#work">← Back to Work</a>
+    <a href="bebop-brain.html">Next Project: Bebop Brain →</a>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="mailto:s.yuqian@wustl.edu" class="footer-link">Email</a>
+        <a href="https://www.instagram.com/yuqian.ss/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/in/yuqian-sun-90630b276/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.artstation.com/summer584" class="footer-link" target="_blank" rel="noopener noreferrer">ArtStation</a>
+      </div>
+      <span class="footer-meta">&copy; 2026 Yuqian Sun</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

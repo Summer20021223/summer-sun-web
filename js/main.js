@@ -50,7 +50,13 @@
      Video src is assigned lazily (on first hover) so nothing downloads
      until a visitor actually shows interest. If no video file exists yet
      at that path, the card simply keeps showing the still cover image. */
+  // Touch-only devices (phones/tablets) have no real hover: a tap would
+  // fire mouseenter, start downloading the 10–13 MB hover clip and then
+  // navigate away. There the card simply shows its cover still and acts
+  // as a plain link. Devices with a mouse/trackpad behave exactly as before.
+  var canHover = !window.matchMedia || window.matchMedia("(hover: hover)").matches;
   document.querySelectorAll(".project-media[data-hover-video]").forEach(function (media) {
+    if (!canHover) return;
     var video = media.querySelector(".project-hover-video");
     if (!video) return;
     var src = media.getAttribute("data-hover-video");

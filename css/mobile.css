@@ -1,0 +1,112 @@
+/* ==========================================================================
+   Mobile & tablet refinements
+   Loaded after style.css (and bebop-brain.css) on every page. EVERY rule
+   here sits inside a max-width media query, so nothing in this file can
+   apply at desktop widths (1024px and up): the desktop site is untouched.
+   ========================================================================== */
+
+/* ---- Tablet + phone (< 1024px) ------------------------------------------
+   <figure class="media-frame"> keeps the browser's default 40px side
+   margins. Once grids narrow (2 columns on tablet, 1 on phone) that margin
+   pushes images past the viewport, so the whole page can be dragged
+   sideways (iOS Safari ignores body { overflow-x: hidden } for this).
+   Its default 1em top/bottom margin also made row gaps much larger than
+   column gaps, so the whole default margin is reset. */
+@media (max-width: 1023px) {
+  figure.media-frame { margin: 0; }
+}
+
+/* ---- Phone (<= 720px, the site's existing mobile breakpoint) ----------- */
+@media (max-width: 720px) {
+  /* One consistent 20px page margin on phones (desktop keeps its fluid
+     clamp(20px, 5vw, 64px) gutter, which drifts to 20–22px here) */
+  :root { --gutter: 20px; }
+
+  /* Keep iOS from inflating text sizes in landscape */
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+  /* Mobile menu: once the page is scrolled, the header's backdrop-filter
+     turns it into the containing block for the fixed full-screen menu,
+     trapping the menu inside the 84px header bar. Drop the filter while
+     the menu is open, and stop the page scrolling behind it. */
+  .nav-open .site-header { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  body.nav-open { overflow: hidden; }
+
+  /* 44px touch target for the menu button; the icon stays 32px wide */
+  .nav-toggle { width: 44px; height: 44px; padding: 6px; margin-right: -6px; }
+
+  /* Homepage showreel: no full-screen black box around a 140px-tall
+     video. The reel runs edge to edge at its native 2.35:1 ratio (still
+     letterboxed, never cropped), directly under the header. */
+  .showreel {
+    min-height: 0;
+    padding: calc(var(--nav-h) + 20px) 0 8px;
+    gap: 14px;
+  }
+  .showreel-frame { width: 100%; }
+
+  /* Homepage project cards: full content width, title above meta */
+  .project-list { gap: 56px; }
+  .project-card-link { width: 100%; }
+  .project-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: 14px;
+    padding-bottom: 16px;
+  }
+  .project-title { font-size: 22px; }
+  .section-heading { margin-bottom: 28px; }
+
+  /* Project films (Cosmic Blue, Bebop Brain): edge-to-edge cinematic
+     player directly under the header instead of a padded, shrunken box */
+  .film-player { padding: calc(var(--nav-h) + 12px) 0 8px; }
+  .film-player .film-player-frame,
+  .film-player .film-player-frame.bb-ratio-169 { width: 100%; }
+
+  /* Cosmic Blue: Character Design block uses the full content width */
+  .character-design-scale .media-label-row,
+  .character-design-scale .character-grid { width: 100%; }
+
+  /* Closing sequences / stacked media: full content width, tighter rhythm */
+  .media-stack { gap: 14px; }
+  .media-stack video,
+  .media-stack img { width: 100%; }
+
+  /* 70%-width label + image pairs read as full width on phones */
+  .media-scale-70 .media-label-row,
+  .media-scale-70 .media-natural { width: 100%; }
+
+  /* Bebop Brain: the Play/Predict/Result panels and the three system
+     stills were a sideways swipe row running past the screen edge. On
+     phones they now stack in one column at the full content width, each
+     at its native portrait ratio, aligned with the headings above. */
+  .bb-trio,
+  .bb-trio.bb-mobile-only {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+  .bb-trio figure { flex: none; }
+
+  /* Bebop Brain pianists: the shared `.media img { height: 100% }` rule
+     stretched the portraits taller than square in the 2-column phone
+     grid, so each row covered the names of the row above. Let the
+     square aspect-ratio set the height. */
+  .bb-pianists img { height: auto; }
+  .bb-pianists { row-gap: 22px; }
+
+  /* Bebop Brain system pipeline: one step per line instead of a wrapped
+     run of arrows */
+  .bb-pipeline { flex-direction: column; gap: 7px; }
+  .bb-pipeline li + li::before { margin: 0 10px 0 0; }
+
+  /* Project footer navigation: stack the two links */
+  .project-footer-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+}

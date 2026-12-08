@@ -29,6 +29,11 @@ h1, h2, h3, h4, p { margin: 0; }
 
 html { background: var(--bg); }
 
+/* Responsive images: <picture> wrappers only choose the file (WebP
+   srcset); display: contents keeps every layout exactly as if the <img>
+   were a direct child, so no existing selector or layout changes. */
+picture { display: contents; }
+
 body {
   background: var(--bg);
   color: var(--fg);
@@ -763,6 +768,7 @@ body {
   max-width: 60ch;
   margin-bottom: 40px;
 }
+.about-bio p + p { margin-top: 1.1em; }
 .about-disciplines {
   margin-bottom: 40px;
 }

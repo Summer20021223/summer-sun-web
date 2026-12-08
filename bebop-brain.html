@@ -4,17 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bebop Brain — Yuqian Sun</title>
-  <meta name="description" content="Bebop Brain — interactive media project by Yuqian Sun.">
+  <meta name="description" content="Bebop Brain — Visualizing the Improvising Mind. An interactive audiovisual installation by Yuqian Sun, with ML collaborator Kai Yan.">
   <link rel="icon" href="assets/logo/logo-placeholder.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" as="image" href="assets/projects/bebop-brain/videos/web/trailer-v4-poster-1920.webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/bebop-brain.css">
 </head>
-<body>
+<body class="bb-page">
 
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
       <a href="index.html" class="logo" aria-label="Home">
         <img src="assets/logo/logo-placeholder.svg" alt="Yuqian Sun logo" class="logo-img">
-        <img src="assets/logo/logo.png" alt="Yuqian Sun mark" class="logo-mark">
+        <picture><source type="image/webp" srcset="assets/logo/web/logo-46.webp 1x, assets/logo/web/logo-92.webp 2x, assets/logo/web/logo-138.webp 3x"><img src="assets/logo/web/logo-138.png" alt="Yuqian Sun mark" class="logo-mark" width="46" height="46" fetchpriority="high"></picture>
       </a>
       <nav class="main-nav" id="mainNav">
         <ul>
@@ -31,139 +33,396 @@
   </header>
 
   <!-- ============================================================
-       1. FULL FILM — real, user-controlled HTML5 player, same treatment
-       as the Cosmic Blue page (.film-player / .film-player-frame). Not
-       muted, not autoplaying, not looping — visitors press play
-       themselves. Video is hosted on Cloudflare R2 (not in this repo);
-       poster image stays local. Update the src below if re-uploaded.
+       01. TRAILER (V4) — user-controlled HTML5 player, same treatment
+       as the other project pages (.film-player), at native 16:9
+       (.bb-ratio-169). Not muted, not autoplaying.
+       LOCAL PREVIEW SOURCE: videos/trailer-v4.mp4 is git-ignored.
+       Before publishing, upload it to R2 and swap the <source> src to
+       https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/bebop-brain/trailer-v4.mp4
        ============================================================ -->
   <section class="film-player">
-    <div class="film-player-frame">
+    <div class="film-player-frame bb-ratio-169">
       <video
         controls
         playsinline
         preload="metadata"
-        poster="assets/projects/bebop-brain/videos/full-film-poster.jpg?v=1787295056">
-        <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/bebop-brain/full-film.mp4" type="video/mp4">
+        poster="assets/projects/bebop-brain/videos/web/trailer-v4-poster-1920.webp">
+        <source src="assets/projects/bebop-brain/videos/trailer-v4.mp4" type="video/mp4">
       </video>
     </div>
   </section>
 
   <!-- ============================================================
-       2. TEXT BLOCK — title, meta, short description
+       01. INTRODUCTION — label, title, subtitle, meta at the top;
+       full-width divider; the two abstract paragraphs below it in two
+       equal columns. Paragraphs stack on mobile.
        ============================================================ -->
-  <section class="media text-block reveal">
+  <section class="media text-block bb-intro reveal">
     <span class="eyebrow">Project</span>
     <h1 class="project-title-lg">Bebop Brain</h1>
+    <p class="bb-subtitle">Visualizing the Improvising Mind</p>
     <div class="project-meta-row">
       <span>2026</span>
       <span>Interactive Media</span>
       <span>Audio Visual</span>
     </div>
+    <div class="bb-intro-cols">
     <p>
-      Bebop Brain is an interactive audiovisual experiment built in Unreal Engine, where
-      live musical input drives the movement, behavior, and visual transformation of a
-      digital brain. Inspired by jazz improvisation, the project explores how spontaneous
-      musical gestures can become responsive motion, particles, and real-time visual
-      systems.
+      <em>Bebop Brain</em> is an interactive audiovisual installation that invites audiences
+      to explore jazz improvisation through play, artificial intelligence and real-time
+      visualization. Visitors are encouraged to play a piano keyboard regardless of their
+      musical experience. A custom machine learning system listens to their performance,
+      predicts upcoming notes through models representing ten jazz pianists, and translates
+      the relationship between musical expectation and surprise into an animated digital brain.
     </p>
+    <p>
+      Composed of luminous circuitry, musical notation and dynamic particles, the brain
+      responds to each performance through changing light, movement and intensity. At the end
+      of each session, the installation reveals the jazz pianist whose modeled musical
+      tendencies most closely resemble the visitor's playing. Rather than evaluating musical
+      proficiency, <em>Bebop Brain</em> celebrates experimentation and makes the seemingly
+      inaccessible language of jazz an approachable, playful and visually rewarding experience.
+    </p>
+    </div>
   </section>
 
   <!-- ============================================================
-       3. INSPIRATION — two reference images at their own natural
-       aspect ratio, height-matched with "music" ~12.5% larger than
-       "book" (.scale-lg).
+       02. THE ARTWORK — square hero render (2700px source, 2400px
+       web copy), centred on black with room to breathe.
        ============================================================ -->
   <section class="media reveal">
+    <div class="media-label-row">
+      <span class="eyebrow">The Artwork</span>
+    </div>
+    <div class="bb-artwork">
+      <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/artwork-hero-800.webp 800w, assets/projects/bebop-brain/images/web/artwork-hero-1200.webp 1200w, assets/projects/bebop-brain/images/web/artwork-hero-1600.webp 1600w, assets/projects/bebop-brain/images/web/artwork-hero-2400.webp 2400w" sizes="(max-width: 720px) 90vw, min(88vh, 1200px)"><img decoding="async" src="assets/projects/bebop-brain/images/artwork-hero.jpg" alt="Bebop Brain — the animated brain: gold and blue circuitry, musical notes and clefs rising from its surface, golden strands extending downward" loading="lazy" width="2400" height="2400"></picture>
+    </div>
+    <p class="bb-quote">Every note becomes part of a living visual system.</p>
+    <div class="bb-head bb-center" style="margin-top: 20px; margin-bottom: 0;">
+      <p>
+        The central visual element is a suspended, animated brain composed of a
+        three-dimensional neural form, electronic circuitry and thousands of luminous musical
+        particles. It is not intended as a scientifically accurate representation of
+        neurological activity, but as a speculative visualization of the subjective experience
+        of listening to and creating jazz.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       03. PLAY / PREDICT / RESULT — artwork triptych (desktop) with
+       a caption row aligned to its three panels; single panels as a
+       swipe row on mobile. Lines are the trailer's approved copy.
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="bb-head">
+      <span class="eyebrow">How It Works</span>
+      <h2>Play · Predict · Result</h2>
+    </div>
+
+    <div class="bb-wide bb-desktop-only">
+      <div class="bb-wide-inner">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/play-predict-result-triptych-800.webp 800w, assets/projects/bebop-brain/images/web/play-predict-result-triptych-1600.webp 1600w, assets/projects/bebop-brain/images/web/play-predict-result-triptych-2400.webp 2400w, assets/projects/bebop-brain/images/web/play-predict-result-triptych-3200.webp 3200w" sizes="(max-width: 720px) 90vw, min(92vw, 1680px)"><img decoding="async" src="assets/projects/bebop-brain/images/play-predict-result-triptych.jpg" alt="Bebop Brain — three screens: playing, prediction with countdown, and the final pianist reveal (Art Tatum)" loading="lazy" width="3200" height="2070"></picture>
+        <div class="bb-stage-captions">
+          <div class="bb-step">
+            <span class="eyebrow"><span class="bb-step-num">01</span>Play</span>
+            <p>Improvise freely on the piano.</p>
+          </div>
+          <div class="bb-step">
+            <span class="eyebrow"><span class="bb-step-num">02</span>Predict</span>
+            <p>Machine learning anticipates musical patterns in real time.</p>
+          </div>
+          <div class="bb-step">
+            <span class="eyebrow"><span class="bb-step-num">03</span>Result</span>
+            <p>Discover which jazz pianist your playing most closely resembles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bb-trio bb-mobile-only">
+      <figure>
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/stage-play-540.webp 540w, assets/projects/bebop-brain/images/web/stage-play-1060.webp 1060w" sizes="72vw"><img decoding="async" src="assets/projects/bebop-brain/images/stage-play.jpg" alt="Bebop Brain — Play" loading="lazy" width="1060" height="1864"></picture>
+        <figcaption>
+          <span class="eyebrow"><span class="bb-step-num">01</span>Play</span>
+          <p>Improvise freely on the piano.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/stage-predict-540.webp 540w, assets/projects/bebop-brain/images/web/stage-predict-1064.webp 1064w" sizes="72vw"><img decoding="async" src="assets/projects/bebop-brain/images/stage-predict.jpg" alt="Bebop Brain — Predict" loading="lazy" width="1064" height="1866"></picture>
+        <figcaption>
+          <span class="eyebrow"><span class="bb-step-num">02</span>Predict</span>
+          <p>Machine learning anticipates musical patterns in real time.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/stage-result-540.webp 540w, assets/projects/bebop-brain/images/web/stage-result-1062.webp 1062w" sizes="72vw"><img decoding="async" src="assets/projects/bebop-brain/images/stage-result.jpg" alt="Bebop Brain — Result" loading="lazy" width="1062" height="1866"></picture>
+        <figcaption>
+          <span class="eyebrow"><span class="bb-step-num">03</span>Result</span>
+          <p>Discover which jazz pianist your playing most closely resembles.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       04. BEHIND THE SYSTEM — ML stills (Unreal game viewport with the
+       MusicalBrainMIDI panel, the same three moments the trailer
+       uses), the system pipeline, then the ten modeled pianists.
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="bb-head">
+      <span class="eyebrow">Behind the System</span>
+      <h2>Behind the Intelligence</h2>
+      <p>
+        Trained on the musical styles of ten jazz pianists, the system analyzes musical input
+        and predicts upcoming notes in real time.
+      </p>
+    </div>
+
+    <div class="bb-trio">
+      <figure>
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/system-musical-input-500.webp 500w, assets/projects/bebop-brain/images/web/system-musical-input-998.webp 998w" sizes="(max-width: 720px) 72vw, min(30vw, 410px)"><img decoding="async" src="assets/projects/bebop-brain/images/system-musical-input.jpg" alt="Bebop Brain — MusicalBrainMIDI plugin panel over the brain: musical input" loading="lazy" width="998" height="1750"></picture>
+        <figcaption><span class="eyebrow">Musical Input</span></figcaption>
+      </figure>
+      <figure>
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/system-real-time-prediction-500.webp 500w, assets/projects/bebop-brain/images/web/system-real-time-prediction-998.webp 998w" sizes="(max-width: 720px) 72vw, min(30vw, 410px)"><img decoding="async" src="assets/projects/bebop-brain/images/system-real-time-prediction.jpg" alt="Bebop Brain — MusicalBrainMIDI plugin panel: real-time prediction scores for ten pianists" loading="lazy" width="998" height="1750"></picture>
+        <figcaption><span class="eyebrow">Real-Time Prediction</span></figcaption>
+      </figure>
+      <figure>
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/system-style-analysis-500.webp 500w, assets/projects/bebop-brain/images/web/system-style-analysis-998.webp 998w" sizes="(max-width: 720px) 72vw, min(30vw, 410px)"><img decoding="async" src="assets/projects/bebop-brain/images/system-style-analysis.jpg" alt="Bebop Brain — MusicalBrainMIDI plugin panel: style analysis and pianist reveal" loading="lazy" width="998" height="1750"></picture>
+        <figcaption><span class="eyebrow">Style Analysis</span></figcaption>
+      </figure>
+    </div>
+
+    <ol class="bb-pipeline" aria-label="System pipeline">
+      <li>MIDI keyboard</li>
+      <li>MusicalBrainMIDI plugin</li>
+      <li>Neural network inference</li>
+      <li>Musical difference scores</li>
+      <li>Unreal Engine Blueprints</li>
+      <li>Niagara particles, lighting, animation &amp; interface</li>
+      <li>Portrait display</li>
+    </ol>
+  </section>
+
+  <!-- PIANIST PORTRAITS: local preview only. The images/pianists/ folder
+       is git-ignored until the photo sources/licences are confirmed.
+       If an image is missing it hides itself and the names remain. -->
+  <section class="media reveal">
+    <div class="bb-head">
+      <span class="eyebrow">Ten Pianists</span>
+      <h2>Ten Pianists. Ten Musical Voices.</h2>
+      <p>A machine learning model trained on ten distinctive jazz piano styles.</p>
+    </div>
+    <ul class="bb-pianists">
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/01-art-tatum-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/01-art-tatum-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/01-art-tatum.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Art Tatum</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/02-brad-mehldau-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/02-brad-mehldau-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/02-brad-mehldau.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Brad Mehldau</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/03-chick-corea-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/03-chick-corea-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/03-chick-corea.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Chick Corea</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/04-erroll-garner-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/04-erroll-garner-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/04-erroll-garner.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Erroll Garner</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/05-hank-jones-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/05-hank-jones-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/05-hank-jones.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Hank Jones</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/06-keith-jarrett-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/06-keith-jarrett-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/06-keith-jarrett.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Keith Jarrett</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/07-kenny-barron-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/07-kenny-barron-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/07-kenny-barron.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Kenny Barron</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/08-mccoy-tyner-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/08-mccoy-tyner-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/08-mccoy-tyner.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>McCoy Tyner</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/09-oscar-peterson-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/09-oscar-peterson-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/09-oscar-peterson.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Oscar Peterson</span></li>
+      <li><picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/pianists/web/10-thelonious-monk-320.webp 320w, assets/projects/bebop-brain/images/pianists/web/10-thelonious-monk-640.webp 640w" sizes="(max-width: 720px) 45vw, 200px"><img decoding="async" width="640" height="640" src="assets/projects/bebop-brain/images/pianists/10-thelonious-monk.jpg" alt="" loading="lazy" onerror="this.remove()"></picture><span>Thelonious Monk</span></li>
+    </ul>
+    <div class="bb-footnote">
+      <p>
+        This approach does not attempt to reproduce the full complexity of a musician's
+        artistic identity; it offers a computational interpretation of stylistic tendencies
+        through musical prediction.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       05. LIVE / JAMMING — new live installation triptych, then the
+       original four live / jamming images (unchanged grid).
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="bb-head">
+      <span class="eyebrow">Live / Jamming</span>
+      <h2>All levels of musical experience are welcome.</h2>
+      <p>
+        No previous musical experience is required. A visitor may press a single key,
+        experiment with a few notes, play a familiar melody or perform a more complex
+        improvisation; every musical gesture produces an immediate visual response.
+      </p>
+    </div>
+    <div class="bb-wide">
+      <div class="bb-wide-inner">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/live-installation-triptych-800.webp 800w, assets/projects/bebop-brain/images/web/live-installation-triptych-1600.webp 1600w, assets/projects/bebop-brain/images/web/live-installation-triptych-2400.webp 2400w, assets/projects/bebop-brain/images/web/live-installation-triptych-3200.webp 3200w" sizes="(max-width: 720px) 90vw, min(92vw, 1680px)"><img decoding="async" src="assets/projects/bebop-brain/images/live-installation-triptych.jpg" alt="Bebop Brain — live installation: portrait display above a piano keyboard, visitors playing, Thelonious Monk revealed on screen" loading="lazy" width="3200" height="2070"></picture>
+      </div>
+    </div>
+  </section>
+
+  <!-- Original LIVE / JAMMING brain renders — 2 × 2 grid of identical
+       4:3 frames. live-0N-crop.jpg are crops (scaled to 1480px, no other change) of the original
+       live-0N.png renders (kept in images/): side margins trimmed, the
+       Unreal Print String debug text cropped out, each crop sized so
+       the brains share the same scale and position. No other edits. -->
+  <section class="media reveal">
+    <div class="media-grid bb-brain-grid">
+      <figure class="media-frame">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/live-01-crop-640.webp 640w, assets/projects/bebop-brain/images/web/live-01-crop-1000.webp 1000w, assets/projects/bebop-brain/images/web/live-01-crop-1480.webp 1480w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" src="assets/projects/bebop-brain/images/live-01-crop.jpg" alt="Bebop Brain — live / jamming 01" loading="lazy" width="1480" height="1110"></picture>
+      </figure>
+      <figure class="media-frame">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/live-02-crop-640.webp 640w, assets/projects/bebop-brain/images/web/live-02-crop-1000.webp 1000w, assets/projects/bebop-brain/images/web/live-02-crop-1480.webp 1480w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" src="assets/projects/bebop-brain/images/live-02-crop.jpg" alt="Bebop Brain — live / jamming 02" loading="lazy" width="1480" height="1110"></picture>
+      </figure>
+      <figure class="media-frame">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/live-03-crop-640.webp 640w, assets/projects/bebop-brain/images/web/live-03-crop-1000.webp 1000w, assets/projects/bebop-brain/images/web/live-03-crop-1480.webp 1480w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" src="assets/projects/bebop-brain/images/live-03-crop.jpg" alt="Bebop Brain — live / jamming 03" loading="lazy" width="1480" height="1110"></picture>
+      </figure>
+      <figure class="media-frame">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/live-04-crop-640.webp 640w, assets/projects/bebop-brain/images/web/live-04-crop-1000.webp 1000w, assets/projects/bebop-brain/images/web/live-04-crop-1480.webp 1480w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" src="assets/projects/bebop-brain/images/live-04-crop.jpg" alt="Bebop Brain — live / jamming 04" loading="lazy" width="1480" height="1110"></picture>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       06. INSPIRATION & DESIGN PROCESS — the original Inspiration,
+       Music Notes and Interactive Device sections, unchanged in size,
+       introduced by one approved sentence on the visual language.
+       ============================================================ -->
+  <section class="media reveal">
+    <div class="bb-head">
+      <span class="eyebrow">Inspiration &amp; Design Process</span>
+      <h2>Visual Language</h2>
+      <p>
+        The visual language draws on Art Deco ornamentation, historical jazz sheet music and
+        mid-century jazz record design: metallic gold, deep blue, geometric repetition and
+        strong contrast against a black background connect the historical visual culture of
+        jazz with contemporary computational aesthetics.
+      </p>
+    </div>
     <div class="media-label-row">
       <span class="eyebrow">Inspiration</span>
     </div>
     <div class="media-duo">
-      <img src="assets/projects/bebop-brain/images/book.png" alt="Bebop Brain — inspiration reference, book" loading="lazy">
-      <img src="assets/projects/bebop-brain/images/music.png" alt="Bebop Brain — inspiration reference, music" loading="lazy" class="scale-lg">
+      <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/book-500.webp 500w, assets/projects/bebop-brain/images/web/book-988.webp 988w" sizes="(max-width: 720px) min(90vw, 420px), 240px"><img decoding="async" width="988" height="1530" src="assets/projects/bebop-brain/images/book.png" alt="Bebop Brain — inspiration reference, book" loading="lazy"></picture>
+      <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/music-500.webp 500w, assets/projects/bebop-brain/images/web/music-1000.webp 1000w" sizes="(max-width: 720px) min(90vw, 420px), 480px"><img decoding="async" width="2154" height="1846" src="assets/projects/bebop-brain/images/music.png" alt="Bebop Brain — inspiration reference, music" loading="lazy" class="scale-lg"></picture>
     </div>
   </section>
 
-  <!-- ============================================================
-       4. MUSIC NOTES — single image at its own natural aspect ratio
-       (2195x779, ~2.82:1) — no forced crop/letterbox. Scaled to 70%
-       width via .media-scale-70 (was full content width).
-       ============================================================ -->
+  <!-- MUSIC NOTES — natural aspect ratio (2195x779), 70% width. -->
   <section class="media reveal">
     <div class="media-scale-70">
       <div class="media-label-row">
         <span class="eyebrow">Music Notes</span>
       </div>
       <div class="media-natural">
-        <img src="assets/projects/bebop-brain/images/music-notes.png" alt="Bebop Brain — music notes" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/music-notes-800.webp 800w, assets/projects/bebop-brain/images/web/music-notes-1400.webp 1400w, assets/projects/bebop-brain/images/web/music-notes-2195.webp 2195w" sizes="(max-width: 720px) 90vw, 67vw"><img decoding="async" width="2195" height="779" src="assets/projects/bebop-brain/images/music-notes.png" alt="Bebop Brain — music notes" loading="lazy"></picture>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       5. INTERACTIVE DEVICE — single image at its own natural aspect
-       ratio (1277x568, ~2.25:1) — no forced crop/letterbox. Scaled to
-       70% width via .media-scale-70, matching Music Notes above.
-       ============================================================ -->
+  <!-- INTERACTIVE DEVICE — natural aspect ratio (1317x306), 70% width. -->
   <section class="media reveal">
     <div class="media-scale-70">
       <div class="media-label-row">
         <span class="eyebrow">Interactive Device</span>
       </div>
       <div class="media-natural">
-        <img src="assets/projects/bebop-brain/images/keyboard.png" alt="Bebop Brain — interactive device, keyboard" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/keyboard-800.webp 800w, assets/projects/bebop-brain/images/web/keyboard-1317.webp 1317w" sizes="(max-width: 720px) 90vw, 67vw"><img decoding="async" width="1317" height="306" src="assets/projects/bebop-brain/images/keyboard.png" alt="Bebop Brain — interactive device, keyboard" loading="lazy"></picture>
       </div>
     </div>
   </section>
 
   <!-- ============================================================
-       6. LIVE / JAMMING — four images, 2-column grid (2 per row).
-       Sources are close but not identical ratios (~1.78-1.85). Uses
-       .natural-fit so each image renders at its own natural size (no
-       forced box, no object-fit, no background) instead of sharing one
-       aspect ratio.
+       07. EARLIER DEVELOPMENT — the original 46 s film (formerly the
+       page's main video), full size at its native 2.35:1, with the
+       page's original description. Hosted on R2 as before.
        ============================================================ -->
   <section class="media reveal">
-    <div class="media-label-row">
-      <span class="eyebrow">Live / Jamming</span>
+    <div class="bb-head">
+      <span class="eyebrow">Earlier Development</span>
+      <p>
+        Bebop Brain is an interactive audiovisual experiment built in Unreal Engine, where
+        live musical input drives the movement, behavior, and visual transformation of a
+        digital brain. Inspired by jazz improvisation, the project explores how spontaneous
+        musical gestures can become responsive motion, particles, and real-time visual
+        systems.
+      </p>
     </div>
-    <div class="media-grid natural-fit">
-      <figure class="media-frame">
-        <img src="assets/projects/bebop-brain/images/live-01.png" alt="Bebop Brain — live / jamming 01" loading="lazy">
-      </figure>
-      <figure class="media-frame">
-        <img src="assets/projects/bebop-brain/images/live-02.png" alt="Bebop Brain — live / jamming 02" loading="lazy">
-      </figure>
-      <figure class="media-frame">
-        <img src="assets/projects/bebop-brain/images/live-03.png" alt="Bebop Brain — live / jamming 03" loading="lazy">
-      </figure>
-      <figure class="media-frame">
-        <img src="assets/projects/bebop-brain/images/live-04.png" alt="Bebop Brain — live / jamming 04" loading="lazy">
-      </figure>
+    <div class="bb-film">
+      <div class="film-player-frame">
+        <video
+          controls
+          playsinline
+          preload="none"
+          poster="assets/projects/bebop-brain/videos/web/full-film-poster-2560.webp">
+          <!-- HEVC original remuxed for fast start (identical) + H.264 fallback.
+               LOCAL PREVIEW: swap to R2 after upload. -->
+          <source src="assets/projects/bebop-brain/videos/web/full-film-hevc.mp4" type='video/mp4; codecs="hvc1"'>
+          <source src="assets/projects/bebop-brain/videos/web/full-film-h264.mp4" type="video/mp4">
+        </video>
+      </div>
     </div>
   </section>
 
   <!-- ============================================================
-       7. CREDITS
+       08. SUBMISSION — first page of the CURRENTS proposal (exported
+       at 300 dpi, web copy 1600x2263, A4 ratio) + submission details.
+       States a submission only, not a selection. The full PDF is not
+       linked. The cover image is git-ignored (contains a pianist
+       photograph whose rights are unconfirmed).
        ============================================================ -->
-  <section class="media credits-block reveal">
+  <section class="media bb-submission reveal">
+    <span class="eyebrow bb-submission-label">Submission</span>
+    <div class="bb-submission-grid">
+      <figure class="bb-submission-cover">
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/currents-2027-proposal-cover-700.webp 700w, assets/projects/bebop-brain/images/web/currents-2027-proposal-cover-1000.webp 1000w" sizes="(max-width: 720px) 300px, 340px"><img decoding="async" src="assets/projects/bebop-brain/images/currents-2027-proposal-cover.jpg" alt="Bebop Brain — exhibition proposal, cover page" loading="lazy" width="1600" height="2263"></picture>
+      </figure>
+      <div class="bb-submission-info">
+        <span class="eyebrow">Submitted to</span>
+        <p class="bb-submission-venue">CURRENTS New Media 2027</p>
+        <p class="bb-submission-place">Santa Fe, New Mexico, USA</p>
+        <p class="bb-submission-doc">Bebop Brain — Exhibition Proposal</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       09. CREDITS — per WEBSITE_HANDOFF.md §6 (confirmed by the artist)
+       ============================================================ -->
+  <section class="media credits-block bb-credits reveal">
     <span class="eyebrow" style="margin-bottom: 20px; display: block;">Credits</span>
     <dl class="credits-grid">
       <div>
-        <dt>Role</dt>
-        <dd>Direction, Technical Art, Design</dd>
+        <dt>Artistic Direction &amp; Development</dt>
+        <dd>Yuqian Sun
+          <span class="bb-credit-note">Artistic concept, visual design, procedural animation, real-time graphics, interaction design and installation development.</span>
+        </dd>
+      </div>
+      <div>
+        <dt>ML Collaborator</dt>
+        <dd>Kai Yan
+          <span class="bb-credit-note">Predictive modeling, machine learning and real-time musical analysis.</span>
+        </dd>
+      </div>
+      <div>
+        <dt>Advisors</dt>
+        <dd>Liam Young, George Legrady</dd>
+      </div>
+      <div>
+        <dt>Unreal Engine Technical Support</dt>
+        <dd>Ina Chen, Andre Zakhya, Orin Torati, Alexey Marfin</dd>
+      </div>
+      <div>
+        <dt>Demonstration &amp; User Testing</dt>
+        <dd>Yuehao Gao, Justin Tan</dd>
       </div>
       <div>
         <dt>Software</dt>
-        <dd>Unreal Engine</dd>
+        <dd>Unreal Engine 5.7, custom C++ plugin MusicalBrainMIDI, ONNX, Niagara</dd>
+      </div>
+      <div>
+        <dt>Recognition</dt>
+        <dd>Best in Show, SCI-Arc End-of-Year Show (earlier version)</dd>
       </div>
       <div>
         <dt>Year</dt>
         <dd>2026</dd>
-      </div>
-      <div>
-        <dt>Type</dt>
-        <dd>Personal Project</dd>
       </div>
     </dl>
   </section>
@@ -176,7 +435,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-links">
-        <a href="mailto:s.yuqian@wustl.edu" class="footer-link">Email</a>
+        <a href="mailto:yuqiansun@ucsb.edu" class="footer-link">Email</a>
         <a href="https://www.instagram.com/yuqian.ss/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.linkedin.com/in/yuqian-sun-90630b276/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.artstation.com/summer584" class="footer-link" target="_blank" rel="noopener noreferrer">ArtStation</a>

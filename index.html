@@ -7,6 +7,8 @@
   <meta name="description" content="Portfolio of Yuqian Sun — motion graphics, 3D, and interactive media.">
   <link rel="icon" href="assets/logo/logo-placeholder.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev">
+  <link rel="preload" as="image" href="assets/showreel/web/showreel-poster-2560.webp" fetchpriority="high">
 </head>
 <body>
 
@@ -16,7 +18,7 @@
         <!-- WORDMARK: swap assets/logo/logo-placeholder.svg for your own SVG or PNG; keep this <img> tag as-is. -->
         <img src="assets/logo/logo-placeholder.svg" alt="Yuqian Sun logo" class="logo-img">
         <!-- LOGO MARK: assets/logo/logo.png sits to the right of the wordmark, same line, vertically centered. -->
-        <img src="assets/logo/logo.png" alt="Yuqian Sun mark" class="logo-mark">
+        <picture><source type="image/webp" srcset="assets/logo/web/logo-46.webp 1x, assets/logo/web/logo-92.webp 2x, assets/logo/web/logo-138.webp 3x"><img src="assets/logo/web/logo-138.png" alt="Yuqian Sun mark" class="logo-mark" width="46" height="46" fetchpriority="high"></picture>
       </a>
       <nav class="main-nav" id="mainNav">
         <ul>
@@ -44,7 +46,10 @@
         playsinline
         disablePictureInPicture
         preload="auto"
-        poster="assets/showreel/poster.svg">
+        poster="assets/showreel/web/showreel-poster-2560.webp">
+        <!-- SHOWREEL: the original file, unmodified (5076x2160 HEVC, same as
+             before the performance pass). Quality takes priority here: no
+             re-encoded or downscaled versions are used for this video. -->
         <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/showreel/showreel.mp4" type="video/mp4">
       </video>
     </div>
@@ -102,7 +107,7 @@
     <div class="footer-inner">
       <div class="footer-links">
         <!-- CONTACT LINKS: edit these href values. Also see contact.html. -->
-        <a href="mailto:s.yuqian@wustl.edu" class="footer-link">Email</a>
+        <a href="mailto:yuqiansun@ucsb.edu" class="footer-link">Email</a>
         <a href="https://www.instagram.com/yuqian.ss/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.linkedin.com/in/yuqian-sun-90630b276/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.artstation.com/summer584" class="footer-link" target="_blank" rel="noopener noreferrer">ArtStation</a>

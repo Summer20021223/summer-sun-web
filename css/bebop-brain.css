@@ -1,0 +1,338 @@
+/* ==========================================================================
+   Bebop Brain — page-specific styles
+   Loaded only by bebop-brain.html, after css/style.css. Every selector is
+   prefixed .bb- (or combined with a .bb- class) so nothing here can affect
+   other pages. Uses the site's own tokens (--gutter, --fg-dim, etc.) so the
+   page keeps the portfolio's typography, spacing and black background.
+   ========================================================================== */
+
+/* ---- 16:9 main trailer -------------------------------------------------
+   Same .film-player treatment as the other project pages, but at the
+   trailer's native 16:9 instead of the 2.35:1 default. Width is capped by
+   viewport height so the whole frame fits on screen on laptops. */
+.film-player-frame.bb-ratio-169 {
+  aspect-ratio: 16 / 9;
+  width: min(100%, max(560px, calc((100vh - var(--nav-h) - 160px) * 16 / 9)), 1920px);
+}
+
+/* ---- Intro additions ---------------------------------------------------- */
+.bb-subtitle {
+  margin: -10px 0 22px;
+  font-size: clamp(15px, 1.6vw, 18px);
+  color: var(--fg-dim);
+  letter-spacing: 0.01em;
+}
+.text-block p + p { margin-top: 1.1em; }
+
+/* ---- Section head: eyebrow + short title + one short paragraph ---------- */
+.bb-head {
+  padding: 0 var(--gutter);
+  max-width: 720px;
+  margin-bottom: clamp(28px, 4.5vw, 52px);
+}
+.bb-head .eyebrow { margin-bottom: 14px; }
+.bb-head h2 {
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+.bb-head p {
+  color: var(--fg-dim);
+  font-size: clamp(15px, 1.4vw, 17px);
+  line-height: 1.7;
+  max-width: 60ch;
+}
+.bb-head p + p { margin-top: 1em; }
+
+/* Centred variant, used under large centred visuals */
+.bb-head.bb-center {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.bb-head.bb-center p { margin-left: auto; margin-right: auto; }
+
+/* ---- Wide image wrapper (triptychs) ------------------------------------- */
+.bb-wide {
+  padding: 0 var(--gutter);
+}
+.bb-wide-inner {
+  max-width: 1680px;
+  margin: 0 auto;
+}
+.bb-wide-inner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---- 02 Artwork: the square hero render --------------------------------- */
+.bb-artwork {
+  padding: 0 var(--gutter);
+}
+.bb-artwork img {
+  display: block;
+  width: min(100%, 88vh, 1200px);
+  height: auto;
+  margin: 0 auto;
+}
+.bb-quote {
+  margin: clamp(28px, 4vw, 44px) auto 0;
+  padding: 0 var(--gutter);
+  text-align: center;
+  font-size: clamp(17px, 2vw, 22px);
+  line-height: 1.5;
+  color: var(--fg);
+  max-width: 34ch;
+}
+
+/* ---- 03 Play / Predict / Result ----------------------------------------
+   Desktop: the full triptych image with a caption row whose three columns
+   line up with the three framed panels in the image (panel edges measured
+   from the 5100px source: 3.36% outer margin, ~1.15% gap).
+   Mobile: the triptych would be too small, so the three single panels
+   are shown instead as a swipeable row (.bb-trio). */
+.bb-stage-captions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 1.15%;
+  padding: 0 3.36%;
+  margin-top: clamp(16px, 2vw, 24px);
+}
+.bb-step .eyebrow { margin-bottom: 8px; }
+.bb-step p {
+  color: var(--fg-dim);
+  font-size: clamp(13px, 1.15vw, 15px);
+  line-height: 1.55;
+  max-width: 34ch;
+}
+.bb-step-num {
+  color: var(--fg-faint);
+  margin-right: 10px;
+}
+.bb-mobile-only,
+.bb-trio.bb-mobile-only { display: none; }
+
+/* ---- Three portrait panels side by side --------------------------------- */
+.bb-trio {
+  padding: 0 var(--gutter);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(12px, 2vw, 28px);
+  max-width: 1260px;
+  margin: 0 auto;
+  box-sizing: content-box;
+}
+.bb-trio figure { margin: 0; }
+.bb-trio img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+}
+.bb-trio figcaption { margin-top: 16px; }
+.bb-trio figcaption .eyebrow { margin-bottom: 8px; }
+.bb-trio figcaption p {
+  color: var(--fg-dim);
+  font-size: clamp(13px, 1.15vw, 15px);
+  line-height: 1.55;
+}
+
+/* ---- System pipeline (one quiet line of steps) -------------------------- */
+.bb-pipeline {
+  list-style: none;
+  padding: 0 var(--gutter);
+  margin: clamp(32px, 5vw, 56px) auto 0;
+  max-width: 1260px;
+  box-sizing: content-box;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 0;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-faint);
+}
+.bb-pipeline li + li::before {
+  content: "→";
+  margin: 0 12px;
+  color: var(--fg-faint);
+}
+
+/* ---- Ten pianists -------------------------------------------------------
+   5 × 2 grid like the trailer's montage. Portraits are local-preview only
+   (git-ignored until rights are cleared): if an image is missing it hides
+   itself (onerror) and the name list still reads correctly. */
+.bb-pianists {
+  list-style: none;
+  padding: 0 var(--gutter);
+  margin: 0 auto;
+  max-width: 1060px;
+  box-sizing: content-box;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: clamp(20px, 3vw, 36px) clamp(12px, 2vw, 24px);
+}
+.bb-pianists img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  filter: grayscale(1);
+  margin-bottom: 10px;
+}
+.bb-pianists span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--fg-dim);
+}
+.bb-footnote {
+  padding: 0 var(--gutter);
+  margin: clamp(28px, 4vw, 44px) auto 0;
+  max-width: 1060px;
+  box-sizing: content-box;
+}
+.bb-footnote p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--fg-faint);
+  max-width: 70ch;
+}
+
+/* ---- Earlier development film (original 46 s cut, 2.35:1) --------------- */
+.bb-film {
+  padding: 0 var(--gutter);
+  display: flex;
+  justify-content: center;
+}
+.bb-film .film-player-frame {
+  width: min(100%, 2911px);
+}
+
+/* ---- Credits additions -------------------------------------------------- */
+.credits-grid .bb-credit-note {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--fg-faint);
+}
+.credits-block.bb-credits { max-width: 860px; }
+
+/* ---- Mobile ------------------------------------------------------------- */
+@media (max-width: 720px) {
+  .bb-desktop-only { display: none; }
+  .bb-mobile-only { display: block; }
+  .bb-trio.bb-mobile-only { display: flex; }
+
+  /* Three portrait panels become a horizontal swipe row */
+  .bb-trio {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .bb-trio::-webkit-scrollbar { display: none; }
+  .bb-trio figure {
+    flex: 0 0 72%;
+    scroll-snap-align: center;
+  }
+
+  .bb-pianists { grid-template-columns: repeat(2, 1fr); }
+
+  /* Keep the original Music Notes / Interactive Device images prominent
+     on phones: full content width instead of the desktop 70%. */
+  .bb-page .media-scale-70 .media-label-row,
+  .bb-page .media-scale-70 .media-natural { width: 100%; }
+  .bb-pipeline { font-size: 10px; }
+}
+
+/* ---- Introduction: header on top, two body columns below -------------
+   Overrides .text-block's 720px max-width for this page only, so the
+   meta-row divider spans the full content width. Below it, the two
+   abstract paragraphs sit side by side in equal columns, same type as
+   .text-block p; they stack below 900px. */
+.text-block.bb-intro { max-width: none; }
+.bb-intro-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(40px, 6vw, 96px);
+  align-items: start;
+}
+.text-block .bb-intro-cols p { max-width: none; }
+.text-block .bb-intro-cols p + p { margin-top: 0; }
+@media (max-width: 900px) {
+  .bb-intro-cols { grid-template-columns: 1fr; }
+  .text-block .bb-intro-cols p + p { margin-top: 1.1em; }
+}
+
+/* ---- Brain render gallery: 2 × 2, identical 4:3 frames ----------------
+   Overrides .media-grid's 2:1 frame and #0a0a0a fill for this page only,
+   so the pure-black crops sit seamlessly on the page background. */
+.bb-brain-grid .media-frame {
+  aspect-ratio: 4 / 3;
+  background: #000;
+}
+.bb-brain-grid .media-frame img { object-fit: cover; }
+
+/* ---- Submission: proposal cover (left) + details (right) ---------------
+   Same frame as the credits block above (hairline top border, gutter,
+   spacing); cover kept at a modest size with a 1px hairline border. */
+.bb-submission {
+  padding: clamp(32px, 6vw, 56px) var(--gutter) 0;
+  margin-left: var(--gutter);
+  margin-right: var(--gutter);
+  padding-left: 0;
+  padding-right: 0;
+  border-top: 1px solid var(--border-soft);
+}
+.bb-submission-label { margin-bottom: clamp(24px, 4vw, 40px); }
+.bb-submission-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  column-gap: clamp(40px, 6vw, 96px);
+  align-items: start;
+}
+.bb-submission-cover { margin: 0; }
+.bb-submission-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+}
+.bb-submission-info .eyebrow { margin-bottom: 14px; }
+.bb-submission-venue {
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+.bb-submission-place {
+  color: var(--fg-dim);
+  font-size: clamp(15px, 1.4vw, 17px);
+  line-height: 1.6;
+}
+.bb-submission-doc {
+  margin-top: 26px;
+  padding-top: 26px;
+  border-top: 1px solid var(--border-soft);
+  color: var(--fg-dim);
+  font-size: clamp(15px, 1.4vw, 17px);
+  line-height: 1.6;
+  max-width: 420px;
+}
+@media (max-width: 720px) {
+  .bb-submission-grid {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+  }
+  .bb-submission-cover { max-width: 300px; }
+}

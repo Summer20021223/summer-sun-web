@@ -14,7 +14,7 @@
     <div class="header-inner">
       <a href="index.html" class="logo" aria-label="Home">
         <img src="assets/logo/logo-placeholder.svg" alt="Yuqian Sun logo" class="logo-img">
-        <img src="assets/logo/logo.png" alt="Yuqian Sun mark" class="logo-mark">
+        <picture><source type="image/webp" srcset="assets/logo/web/logo-46.webp 1x, assets/logo/web/logo-92.webp 2x, assets/logo/web/logo-138.webp 3x"><img src="assets/logo/web/logo-138.png" alt="Yuqian Sun mark" class="logo-mark" width="46" height="46" fetchpriority="high"></picture>
       </a>
       <nav class="main-nav" id="mainNav">
         <ul>
@@ -36,40 +36,45 @@
     <div class="about-layout">
 
       <div class="about-portrait reveal">
-        <img src="assets/about/portrait01.jpg" alt="Portrait of Yuqian Sun" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/about/web/portrait01-600.webp 600w, assets/about/web/portrait01-900.webp 900w, assets/about/web/portrait01-1212.webp 1212w" sizes="(max-width: 720px) 90vw, 42vw"><img fetchpriority="high" width="1212" height="1706" src="assets/about/portrait01.jpg" alt="Portrait of Yuqian Sun"></picture>
       </div>
 
       <div class="reveal">
         <span class="eyebrow">About</span>
         <h1 class="about-name">Yuqian Sun</h1>
 
-        <p class="about-bio">
-          With a background in both 3D design and computer engineering, I am a creative
-          technologist working across motion design, worldbuilding, and interactive media.
-          My practice explores how technology can shape immersive audiovisual experiences
-          through movement, space, and interaction. Drawing from my interests in music,
-          cinematic environments, and real-time systems, I use tools such as Unreal Engine
-          to create speculative worlds and responsive visual experiences that blur the
-          boundaries between design, technology, and storytelling. As a huge jazz and
-          blues fan, I'm particularly interested in bringing the spontaneity and
-          improvisational spirit of jazz into my creative practice.
-        </p>
+        <div class="about-bio">
+          <p>With a background in 3D design and computer science, I am a technical artist, creative
+          technologist, and researcher working at the intersection of art, design, and computation.
+          My creative practice spans real-time graphics, procedural animation, cinematic worldbuilding,
+          and interactive media, bridging technical development with visual storytelling.</p>
+          <p>I am currently pursuing a Ph.D. in Media Arts and Technology at the University of California,
+          Santa Barbara, as a Chancellor’s Fellow. My research explores human–AI co-creation, generative
+          systems, and computational tools that extend human creativity. As a huge jazz and blues fan on
+          the side, I enjoy bringing the spontaneity and improvisational spirit of jazz into my creative
+          practice.</p>
+        </div>
 
         <div class="about-disciplines">
           <span class="eyebrow" style="margin-bottom: 14px; display: block;">Areas of Practice</span>
           <!-- DISCIPLINES: edit / add / remove list items as needed. -->
           <ul>
-            <li>Motion Graphics</li>
+            <li>Real-Time Graphics</li>
             <li>3D / CGI</li>
-            <li>Interactive Media</li>
+            <li>Motion Graphics</li>
             <li>Unreal Engine</li>
+            <li>Procedural Design</li>
+            <li>Interactive Media</li>
+            <li>Human–AI Co-Creation</li>
+            <li>Generative Systems</li>
             <li>Creative Technology</li>
           </ul>
         </div>
 
         <div class="about-cv">
-          <!-- CV / RESUME LINK: replace "#" with a link to your PDF resume, e.g. assets/about/cv.pdf -->
-          <a href="resume.html">View CV / Resume →</a>
+          <!-- CV / RESUME LINK: points to the current CV PDF (Dec 2026). The previous
+               resume.html is kept in the repo but no longer linked. -->
+          <a href="assets/about/Yuqian_Sun_CV_2026_Final.pdf">View CV / Resume →</a>
           <a href="https://yuqiansundesign.com" target="_blank" rel="noopener noreferrer">View More Research Works →</a>
         </div>
       </div>
@@ -80,7 +85,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-links">
-        <a href="mailto:s.yuqian@wustl.edu" class="footer-link">Email</a>
+        <a href="mailto:yuqiansun@ucsb.edu" class="footer-link">Email</a>
         <a href="https://www.instagram.com/yuqian.ss/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.linkedin.com/in/yuqian-sun-90630b276/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.artstation.com/summer584" class="footer-link" target="_blank" rel="noopener noreferrer">ArtStation</a>

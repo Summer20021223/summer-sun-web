@@ -7,6 +7,7 @@
   <meta name="description" content="Cosmic Blue — motion graphics project by Yuqian Sun.">
   <link rel="icon" href="assets/logo/logo-placeholder.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" as="image" href="assets/projects/cosmic-blue/videos/web/full-film-poster-2538.webp" fetchpriority="high">
 </head>
 <body>
 
@@ -14,7 +15,7 @@
     <div class="header-inner">
       <a href="index.html" class="logo" aria-label="Home">
         <img src="assets/logo/logo-placeholder.svg" alt="Yuqian Sun logo" class="logo-img">
-        <img src="assets/logo/logo.png" alt="Yuqian Sun mark" class="logo-mark">
+        <picture><source type="image/webp" srcset="assets/logo/web/logo-46.webp 1x, assets/logo/web/logo-92.webp 2x, assets/logo/web/logo-138.webp 3x"><img src="assets/logo/web/logo-138.png" alt="Yuqian Sun mark" class="logo-mark" width="46" height="46" fetchpriority="high"></picture>
       </a>
       <nav class="main-nav" id="mainNav">
         <ul>
@@ -42,8 +43,11 @@
         controls
         playsinline
         preload="metadata"
-        poster="assets/projects/cosmic-blue/videos/full-film-poster.jpg?v=1787287952">
-        <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/full-film.mp4" type="video/mp4">
+        poster="assets/projects/cosmic-blue/videos/web/full-film-poster-2538.webp">
+        <!-- HEVC original, remuxed for fast start (identical picture/sound); H.264
+             fallback for browsers without HEVC. LOCAL PREVIEW: swap to R2 after upload. -->
+        <source src="assets/projects/cosmic-blue/videos/web/full-film-hevc.mp4" type='video/mp4; codecs="hvc1"'>
+        <source src="assets/projects/cosmic-blue/videos/web/full-film-h264.mp4" type="video/mp4">
       </video>
     </div>
   </section>
@@ -75,19 +79,19 @@
     </div>
     <div class="media-quad">
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/inspiration-01.png" alt="Cosmic Blue — inspiration reference 01" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/inspiration-01-400.webp 400w, assets/projects/cosmic-blue/images/web/inspiration-01-800.webp 800w, assets/projects/cosmic-blue/images/web/inspiration-01-1200.webp 1200w" sizes="(max-width: 720px) 45vw, 24vw"><img decoding="async" width="3024" height="4032" src="assets/projects/cosmic-blue/images/inspiration-01.png" alt="Cosmic Blue — inspiration reference 01" loading="lazy"></picture>
       </figure>
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/inspiration-02.png" alt="Cosmic Blue — inspiration reference 02" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/inspiration-02-400.webp 400w, assets/projects/cosmic-blue/images/web/inspiration-02-800.webp 800w, assets/projects/cosmic-blue/images/web/inspiration-02-1200.webp 1200w" sizes="(max-width: 720px) 45vw, 24vw"><img decoding="async" width="3024" height="4032" src="assets/projects/cosmic-blue/images/inspiration-02.png" alt="Cosmic Blue — inspiration reference 02" loading="lazy"></picture>
       </figure>
       <figure class="media-frame">
         <!-- This source photo is landscape while its card is portrait, so a plain
              center crop cuts too much of the stage/audience on one side. Tuned
              object-position keeps the full band and most of the crowd in frame. -->
-        <img src="assets/projects/cosmic-blue/images/inspiration-03.png" alt="Cosmic Blue — inspiration reference 03" loading="lazy" style="object-position: 40% center;">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/inspiration-03-400.webp 400w, assets/projects/cosmic-blue/images/web/inspiration-03-800.webp 800w, assets/projects/cosmic-blue/images/web/inspiration-03-1200.webp 1200w" sizes="(max-width: 720px) 45vw, 24vw"><img decoding="async" width="4032" height="3024" src="assets/projects/cosmic-blue/images/inspiration-03.png" alt="Cosmic Blue — inspiration reference 03" loading="lazy" style="object-position: 40% center;"></picture>
       </figure>
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/inspiration-04.png" alt="Cosmic Blue — inspiration reference 04" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/inspiration-04-400.webp 400w, assets/projects/cosmic-blue/images/web/inspiration-04-800.webp 800w, assets/projects/cosmic-blue/images/web/inspiration-04-1200.webp 1200w" sizes="(max-width: 720px) 45vw, 24vw"><img decoding="async" width="3024" height="4032" src="assets/projects/cosmic-blue/images/inspiration-04.png" alt="Cosmic Blue — inspiration reference 04" loading="lazy"></picture>
       </figure>
     </div>
   </section>
@@ -102,16 +106,16 @@
     </div>
     <div class="media-grid">
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/concept-01.png" alt="Cosmic Blue — concept image 01" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/concept-01-640.webp 640w, assets/projects/cosmic-blue/images/web/concept-01-1000.webp 1000w, assets/projects/cosmic-blue/images/web/concept-01-1536.webp 1536w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" width="1536" height="768" src="assets/projects/cosmic-blue/images/concept-01.png" alt="Cosmic Blue — concept image 01" loading="lazy"></picture>
       </figure>
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/concept-02.png" alt="Cosmic Blue — concept image 02" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/concept-02-640.webp 640w, assets/projects/cosmic-blue/images/web/concept-02-1000.webp 1000w, assets/projects/cosmic-blue/images/web/concept-02-1536.webp 1536w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" width="1536" height="768" src="assets/projects/cosmic-blue/images/concept-02.png" alt="Cosmic Blue — concept image 02" loading="lazy"></picture>
       </figure>
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/concept-03.png" alt="Cosmic Blue — concept image 03" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/concept-03-640.webp 640w, assets/projects/cosmic-blue/images/web/concept-03-1000.webp 1000w, assets/projects/cosmic-blue/images/web/concept-03-1536.webp 1536w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" width="1536" height="768" src="assets/projects/cosmic-blue/images/concept-03.png" alt="Cosmic Blue — concept image 03" loading="lazy"></picture>
       </figure>
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/concept-04.png" alt="Cosmic Blue — concept image 04" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/concept-04-640.webp 640w, assets/projects/cosmic-blue/images/web/concept-04-1000.webp 1000w, assets/projects/cosmic-blue/images/web/concept-04-1600.webp 1600w, assets/projects/cosmic-blue/images/web/concept-04-2400.webp 2400w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" width="3416" height="1702" src="assets/projects/cosmic-blue/images/concept-04.png" alt="Cosmic Blue — concept image 04" loading="lazy"></picture>
       </figure>
     </div>
   </section>
@@ -131,13 +135,13 @@
       </div>
       <div class="character-grid">
         <figure class="media-frame">
-          <img src="assets/projects/cosmic-blue/images/character-01.png" alt="Cosmic Blue — character design 01" loading="lazy">
+          <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/character-01-303.webp 303w" sizes="(max-width: 720px) 72vw, 38vw"><img decoding="async" width="303" height="222" src="assets/projects/cosmic-blue/images/character-01.png" alt="Cosmic Blue — character design 01" loading="lazy"></picture>
         </figure>
         <figure class="media-frame crop-ui">
-          <img src="assets/projects/cosmic-blue/images/character-02.png" alt="Cosmic Blue — character design 02" loading="lazy">
+          <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/character-02-640.webp 640w, assets/projects/cosmic-blue/images/web/character-02-1000.webp 1000w, assets/projects/cosmic-blue/images/web/character-02-1600.webp 1600w, assets/projects/cosmic-blue/images/web/character-02-2400.webp 2400w" sizes="(max-width: 720px) 81vw, 42vw"><img decoding="async" width="3839" height="2159" src="assets/projects/cosmic-blue/images/character-02.png" alt="Cosmic Blue — character design 02" loading="lazy"></picture>
         </figure>
         <figure class="media-frame crop-ui">
-          <img src="assets/projects/cosmic-blue/images/character-03.png" alt="Cosmic Blue — character design 03" loading="lazy">
+          <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/character-03-640.webp 640w, assets/projects/cosmic-blue/images/web/character-03-1000.webp 1000w, assets/projects/cosmic-blue/images/web/character-03-1600.webp 1600w, assets/projects/cosmic-blue/images/web/character-03-2400.webp 2400w" sizes="(max-width: 720px) 81vw, 42vw"><img decoding="async" width="3839" height="2159" src="assets/projects/cosmic-blue/images/character-03.png" alt="Cosmic Blue — character design 03" loading="lazy"></picture>
         </figure>
         <figure class="media-frame crop-ui">
           <!-- Behaves like a looping GIF, not a video player: no controls,
@@ -147,7 +151,7 @@
                it pauses again once scrolled out. -->
           <video
             class="lazy-video"
-            data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/character-04.mp4"
+            data-src="assets/projects/cosmic-blue/videos/web/character-04-1280.mp4"
             muted loop playsinline preload="none">
           </video>
         </figure>
@@ -167,16 +171,16 @@
     </div>
     <div class="media-grid ratio-scene">
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/scene-01.png" alt="Cosmic Blue — scene design 01" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/scene-01-640.webp 640w, assets/projects/cosmic-blue/images/web/scene-01-1000.webp 1000w, assets/projects/cosmic-blue/images/web/scene-01-1600.webp 1600w, assets/projects/cosmic-blue/images/web/scene-01-2400.webp 2400w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" width="2912" height="1382" src="assets/projects/cosmic-blue/images/scene-01.png" alt="Cosmic Blue — scene design 01" loading="lazy"></picture>
       </figure>
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/scene-02.png" alt="Cosmic Blue — scene design 02" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/scene-02-640.webp 640w, assets/projects/cosmic-blue/images/web/scene-02-1000.webp 1000w, assets/projects/cosmic-blue/images/web/scene-02-1600.webp 1600w, assets/projects/cosmic-blue/images/web/scene-02-2400.webp 2400w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" width="2912" height="1382" src="assets/projects/cosmic-blue/images/scene-02.png" alt="Cosmic Blue — scene design 02" loading="lazy"></picture>
       </figure>
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/scene-03.png" alt="Cosmic Blue — scene design 03" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/scene-03-640.webp 640w, assets/projects/cosmic-blue/images/web/scene-03-1000.webp 1000w, assets/projects/cosmic-blue/images/web/scene-03-1600.webp 1600w, assets/projects/cosmic-blue/images/web/scene-03-2400.webp 2400w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" width="2912" height="1382" src="assets/projects/cosmic-blue/images/scene-03.png" alt="Cosmic Blue — scene design 03" loading="lazy"></picture>
       </figure>
       <figure class="media-frame">
-        <img src="assets/projects/cosmic-blue/images/scene-04.png" alt="Cosmic Blue — scene design 04" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/scene-04-640.webp 640w, assets/projects/cosmic-blue/images/web/scene-04-1000.webp 1000w, assets/projects/cosmic-blue/images/web/scene-04-1600.webp 1600w, assets/projects/cosmic-blue/images/web/scene-04-2400.webp 2400w" sizes="(max-width: 720px) 90vw, 47vw"><img decoding="async" width="2912" height="1382" src="assets/projects/cosmic-blue/images/scene-04.png" alt="Cosmic Blue — scene design 04" loading="lazy"></picture>
       </figure>
     </div>
   </section>
@@ -190,28 +194,48 @@
       <span class="eyebrow">Style Reference</span>
     </div>
     <div class="media-natural">
-      <img src="assets/projects/cosmic-blue/images/style-reference.png" alt="Cosmic Blue — style reference" loading="lazy">
+      <picture><source type="image/webp" srcset="assets/projects/cosmic-blue/images/web/style-reference-800.webp 800w, assets/projects/cosmic-blue/images/web/style-reference-1400.webp 1400w, assets/projects/cosmic-blue/images/web/style-reference-2192.webp 2192w" sizes="95vw"><img decoding="async" width="2192" height="787" src="assets/projects/cosmic-blue/images/style-reference.png" alt="Cosmic Blue — style reference" loading="lazy"></picture>
     </div>
   </section>
 
   <!-- ============================================================
        8. FINAL SEQUENCE — seven closing video shots, stacked one per
-       row at each clip's own natural aspect ratio (no crop/stretch).
-       Each behaves like a moving shot, not a player: no controls,
-       muted/loop/playsinline, lazy-loaded via the existing .lazy-video
-       IntersectionObserver in js/main.js — src is only assigned (and
-       playback starts) once scrolled into view, and pauses again once
-       scrolled out.
+       row, autoplay/muted/loop/playsinline as before. Performance: each
+       receives its poster and its source (2560 px web
+       encode, or 1280 px on phones) about 1.5 screens before it scrolls
+       into view (js/main.js "Deferred autoplay videos"); once loaded it
+       keeps looping like before. LOCAL PREVIEW paths: swap to R2 after upload.
        ============================================================ -->
   <section class="media reveal">
     <div class="media-stack">
-      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot7%20copy.mp4" muted loop playsinline preload="none"></video>
-      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot4%20copy.mp4" muted loop playsinline preload="none"></video>
-      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot13%20copy.mp4" muted loop playsinline preload="none"></video>
-      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot8%20copy.mp4" muted loop playsinline preload="none"></video>
-      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot19%20copy.mp4" muted loop playsinline preload="none"></video>
-      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot12%20copy.mp4" muted loop playsinline preload="none"></video>
-      <video class="lazy-video" data-src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/cosmic-blue/Shoot23%20copy.mp4" muted loop playsinline preload="none"></video>
+      <video class="defer-video" autoplay muted loop playsinline preload="none" width="3840" height="2160"
+        data-poster="assets/projects/cosmic-blue/videos/web/shoot7-poster-1920.webp"
+        data-src="assets/projects/cosmic-blue/videos/web/shoot7-2560.mp4"
+        data-src-mobile="assets/projects/cosmic-blue/videos/web/shoot7-1280.mp4"></video>
+      <video class="defer-video" autoplay muted loop playsinline preload="none" width="3840" height="2160"
+        data-poster="assets/projects/cosmic-blue/videos/web/shoot4-poster-1920.webp"
+        data-src="assets/projects/cosmic-blue/videos/web/shoot4-2560.mp4"
+        data-src-mobile="assets/projects/cosmic-blue/videos/web/shoot4-1280.mp4"></video>
+      <video class="defer-video" autoplay muted loop playsinline preload="none" width="3840" height="2160"
+        data-poster="assets/projects/cosmic-blue/videos/web/shoot13-poster-1920.webp"
+        data-src="assets/projects/cosmic-blue/videos/web/shoot13-2560.mp4"
+        data-src-mobile="assets/projects/cosmic-blue/videos/web/shoot13-1280.mp4"></video>
+      <video class="defer-video" autoplay muted loop playsinline preload="none" width="3840" height="2160"
+        data-poster="assets/projects/cosmic-blue/videos/web/shoot8-poster-1920.webp"
+        data-src="assets/projects/cosmic-blue/videos/web/shoot8-2560.mp4"
+        data-src-mobile="assets/projects/cosmic-blue/videos/web/shoot8-1280.mp4"></video>
+      <video class="defer-video" autoplay muted loop playsinline preload="none" width="3840" height="2160"
+        data-poster="assets/projects/cosmic-blue/videos/web/shoot19-poster-1920.webp"
+        data-src="assets/projects/cosmic-blue/videos/web/shoot19-2560.mp4"
+        data-src-mobile="assets/projects/cosmic-blue/videos/web/shoot19-1280.mp4"></video>
+      <video class="defer-video" autoplay muted loop playsinline preload="none" width="3840" height="2160"
+        data-poster="assets/projects/cosmic-blue/videos/web/shoot12-poster-1920.webp"
+        data-src="assets/projects/cosmic-blue/videos/web/shoot12-2560.mp4"
+        data-src-mobile="assets/projects/cosmic-blue/videos/web/shoot12-1280.mp4"></video>
+      <video class="defer-video" autoplay muted loop playsinline preload="none" width="3840" height="2160"
+        data-poster="assets/projects/cosmic-blue/videos/web/shoot23-poster-1920.webp"
+        data-src="assets/projects/cosmic-blue/videos/web/shoot23-2560.mp4"
+        data-src-mobile="assets/projects/cosmic-blue/videos/web/shoot23-1280.mp4"></video>
     </div>
   </section>
 
@@ -222,8 +246,20 @@
     <span class="eyebrow" style="margin-bottom: 20px; display: block;">Credits</span>
     <dl class="credits-grid">
       <div>
-        <dt>Role</dt>
-        <dd>Direction, Animation, 3D</dd>
+        <dt>Artistic Direction &amp; Development</dt>
+        <dd>Yuqian Sun</dd>
+      </div>
+      <div>
+        <dt>Responsibilities</dt>
+        <dd>Art direction, visual design, 3D animation and cinematic production.</dd>
+      </div>
+      <div>
+        <dt>Unreal Engine Technical Support</dt>
+        <dd>Ina Chen, Andre Zakhya, Orin Torati, Alexey Marfin</dd>
+      </div>
+      <div>
+        <dt>Special Thanks</dt>
+        <dd>Liam Young</dd>
       </div>
       <div>
         <dt>Software</dt>
@@ -235,7 +271,7 @@
       </div>
       <div>
         <dt>Type</dt>
-        <dd>Personal Project</dd>
+        <dd>Independent Creative Project</dd>
       </div>
     </dl>
   </section>
@@ -248,7 +284,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-links">
-        <a href="mailto:s.yuqian@wustl.edu" class="footer-link">Email</a>
+        <a href="mailto:yuqiansun@ucsb.edu" class="footer-link">Email</a>
         <a href="https://www.instagram.com/yuqian.ss/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.linkedin.com/in/yuqian-sun-90630b276/" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.artstation.com/summer584" class="footer-link" target="_blank" rel="noopener noreferrer">ArtStation</a>

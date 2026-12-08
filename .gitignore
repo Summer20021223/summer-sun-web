@@ -6,3 +6,11 @@ assets/**/*.mp4
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Bebop Brain pianist portraits: local preview only until image rights
+# are confirmed. Remove this rule once cleared for publication.
+assets/projects/bebop-brain/images/pianists/
+# Proposal cover (contains a pianist photograph whose rights are unconfirmed):
+# local preview only until cleared.
+assets/projects/bebop-brain/images/currents-2027-proposal-cover.jpg
+assets/projects/bebop-brain/images/web/currents-2027-proposal-cover-*.webp

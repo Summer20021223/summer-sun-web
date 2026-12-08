@@ -101,8 +101,12 @@
 
   /* ---- Lazy-loaded in-page videos (project detail pages) ----
      Any <video class="lazy-video" data-src="..."> only receives its
-     source once it scrolls near the viewport, and pauses again once it
-     scrolls away — keeps heavy project pages light on first load. */
+     source once it's approaching the viewport (real src assigned +
+     load() called), autoplays once actually visible, and pauses again
+     once it scrolls away — keeps heavy project pages (e.g. Cosmic
+     Blue's seven closing shots) from fetching/decoding everything at
+     once. rootMargin gives each clip a head start so it's buffered
+     before the user actually reaches it. */
   var lazyVideos = document.querySelectorAll("video.lazy-video[data-src]");
   if (lazyVideos.length) {
     if ("IntersectionObserver" in window) {
@@ -111,7 +115,10 @@
           entries.forEach(function (entry) {
             var v = entry.target;
             if (entry.isIntersecting) {
-              if (!v.src) v.src = v.getAttribute("data-src");
+              if (!v.src) {
+                v.src = v.getAttribute("data-src");
+                v.load();
+              }
               var p = v.play();
               if (p && p.catch) p.catch(function () {});
             } else if (v.src) {
@@ -123,7 +130,44 @@
       );
       lazyVideos.forEach(function (v) { io.observe(v); });
     } else {
-      lazyVideos.forEach(function (v) { v.src = v.getAttribute("data-src"); });
+      lazyVideos.forEach(function (v) {
+        v.src = v.getAttribute("data-src");
+        v.load();
+      });
+    }
+  }
+
+  /* ---- Deferred autoplay videos (e.g. Cosmic Blue closing shots) ----
+     <video class="defer-video" autoplay muted loop data-src="..."
+     data-src-mobile="..." data-poster="..."> only gets its poster and
+     source about 1.5 screens before it scrolls into view; from then
+     on the native autoplay/loop attributes behave exactly as before (it
+     is not paused when scrolled away). Phones get the lighter mobile file. */
+  var deferVideos = document.querySelectorAll("video.defer-video[data-src]");
+  if (deferVideos.length) {
+    var small = window.matchMedia && window.matchMedia("(max-width: 900px)").matches;
+    var startVideo = function (v) {
+      if (v.getAttribute("src")) return;
+      if (v.getAttribute("data-poster")) v.poster = v.getAttribute("data-poster");
+      v.src = (small && v.getAttribute("data-src-mobile")) || v.getAttribute("data-src");
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    };
+    if ("IntersectionObserver" in window) {
+      var deferIo = new IntersectionObserver(
+        function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              startVideo(entry.target);
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { rootMargin: "150% 0px" }
+      );
+      deferVideos.forEach(function (v) { deferIo.observe(v); });
+    } else {
+      deferVideos.forEach(startVideo);
     }
   }
 

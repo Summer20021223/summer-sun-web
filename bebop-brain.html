@@ -36,9 +36,7 @@
        01. TRAILER (V4) — user-controlled HTML5 player, same treatment
        as the other project pages (.film-player), at native 16:9
        (.bb-ratio-169). Not muted, not autoplaying.
-       LOCAL PREVIEW SOURCE: videos/trailer-v4.mp4 is git-ignored.
-       Before publishing, upload it to R2 and swap the <source> src to
-       https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/bebop-brain/trailer-v4.mp4
+       Video: the final V4 export, unmodified, hosted on Cloudflare R2.
        ============================================================ -->
   <section class="film-player">
     <div class="film-player-frame bb-ratio-169">
@@ -47,7 +45,7 @@
         playsinline
         preload="metadata"
         poster="assets/projects/bebop-brain/videos/web/trailer-v4-poster-1920.webp">
-        <source src="assets/projects/bebop-brain/videos/trailer-v4.mp4" type="video/mp4">
+        <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/bebop-brain/trailer-v4.mp4" type="video/mp4">
       </video>
     </div>
   </section>
@@ -206,9 +204,8 @@
     </ol>
   </section>
 
-  <!-- PIANIST PORTRAITS: local preview only. The images/pianists/ folder
-       is git-ignored until the photo sources/licences are confirmed.
-       If an image is missing it hides itself and the names remain. -->
+  <!-- PIANIST PORTRAITS: publication confirmed by the artist (Dec 2026).
+       If an image is ever missing it hides itself and the names remain. -->
   <section class="media reveal">
     <div class="bb-head">
       <span class="eyebrow">Ten Pianists</span>
@@ -352,9 +349,9 @@
           preload="none"
           poster="assets/projects/bebop-brain/videos/web/full-film-poster-2560.webp">
           <!-- HEVC original remuxed for fast start (identical) + H.264 fallback.
-               LOCAL PREVIEW: swap to R2 after upload. -->
-          <source src="assets/projects/bebop-brain/videos/web/full-film-hevc.mp4" type='video/mp4; codecs="hvc1"'>
-          <source src="assets/projects/bebop-brain/videos/web/full-film-h264.mp4" type="video/mp4">
+               Hosted on Cloudflare R2. -->
+          <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/bebop-brain/web/full-film-hevc.mp4" type='video/mp4; codecs="hvc1"'>
+          <source src="https://pub-478301f0eb4d478497fa4d81d5b4b458.r2.dev/projects/bebop-brain/web/full-film-h264.mp4" type="video/mp4">
         </video>
       </div>
     </div>

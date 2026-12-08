@@ -301,6 +301,8 @@
   align-items: start;
 }
 .bb-submission-cover { margin: 0; }
+/* Cover not published yet (git-ignored): details take the full width */
+.bb-submission-grid.no-cover { grid-template-columns: minmax(0, 1fr); }
 .bb-submission-cover img {
   display: block;
   width: 100%;

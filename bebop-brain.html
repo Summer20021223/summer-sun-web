@@ -365,13 +365,14 @@
        at 300 dpi, web copy 1600x2263, A4 ratio) + submission details.
        States a submission only, not a selection. The full PDF is not
        linked. The cover image is git-ignored (contains a pianist
-       photograph whose rights are unconfirmed).
+       photograph whose rights are unconfirmed). If the image is not on the
+       server it removes itself and the details take the full width.
        ============================================================ -->
   <section class="media bb-submission reveal">
     <span class="eyebrow bb-submission-label">Submission</span>
     <div class="bb-submission-grid">
       <figure class="bb-submission-cover">
-        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/currents-2027-proposal-cover-700.webp 700w, assets/projects/bebop-brain/images/web/currents-2027-proposal-cover-1000.webp 1000w" sizes="(max-width: 720px) 300px, 340px"><img decoding="async" src="assets/projects/bebop-brain/images/currents-2027-proposal-cover.jpg" alt="Bebop Brain — exhibition proposal, cover page" loading="lazy" width="1600" height="2263"></picture>
+        <picture><source type="image/webp" srcset="assets/projects/bebop-brain/images/web/currents-2027-proposal-cover-700.webp 700w, assets/projects/bebop-brain/images/web/currents-2027-proposal-cover-1000.webp 1000w" sizes="(max-width: 720px) 300px, 340px"><img onerror="var g=this.closest('.bb-submission-grid');if(g){g.classList.add('no-cover');}this.closest('figure').remove();" decoding="async" src="assets/projects/bebop-brain/images/currents-2027-proposal-cover.jpg" alt="Bebop Brain — exhibition proposal, cover page" loading="lazy" width="1600" height="2263"></picture>
       </figure>
       <div class="bb-submission-info">
         <span class="eyebrow">Submitted to</span>

@@ -6,8 +6,3 @@ assets/**/*.mp4
 # OS junk
 .DS_Store
 Thumbs.db
-
-# Proposal cover (contains a pianist photograph whose rights are unconfirmed):
-# local preview only until cleared.
-assets/projects/bebop-brain/images/currents-2027-proposal-cover.jpg
-assets/projects/bebop-brain/images/web/currents-2027-proposal-cover-*.webp
